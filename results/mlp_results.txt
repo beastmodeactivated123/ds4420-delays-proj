@@ -8,3 +8,13 @@ MLP, hidden layers (64, 32), cutoff 0.21
   Precision: 0.336
   Recall:    0.613
   Accuracy:  0.626
+
+Permutation importance (drop in AUC):
+  dep_hour     0.0488
+  arr_hour     0.0283
+  month        0.0159
+  origin       0.0157
+  dest         0.0156
+  carrier      0.0154
+  day_of_week  0.0116
+  distance     0.0025
